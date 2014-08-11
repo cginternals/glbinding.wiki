@@ -201,11 +201,6 @@ GL_3DFX_tbuffer
 
 ...
 
-GL_EXT_gpu_program_parameters (supported)
-	(0x000000005FBB10D0) glProgramEnvParameters4fvEXT
-	(0x000000005FBB1650) glProgramLocalParameters4fvEXT
-...
-
 GL_ARB_map_buffer_range (supported)
 	(0x000000005FBA5010) glMapBufferRange
 	(0x000000005FB93E10) glFlushMappedBufferRange
@@ -221,13 +216,6 @@ GL_ARB_arrays_of_arrays (supported)
 GL_ARB_clear_buffer_object (supported)
 	(0x000000005FB869D0) glClearBufferData
 	(0x000000005FB86A50) glClearBufferSubData
-
-GL_ARB_compute_shader (supported)
-	(0x000000005FB90B50) glDispatchCompute
-	(0x000000005FB90C50) glDispatchComputeIndirect
-
-GL_ARB_copy_image (supported)
-	(0x000000005FB8D850) glCopyImageSubData
 
 ...
 
