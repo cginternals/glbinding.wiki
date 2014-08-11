@@ -24,7 +24,7 @@ It compares the execution times of identical rendering code, dispatched once wit
 
 Various outputs of compare on different systems: 
 
-#### Windows 8.1, NVIDIA Geforce GTX 680
+##### Windows 8.1, NVIDIA Geforce GTX 680
 
 Intel(R) Xeon(R) CPU W3530 @ 2.8GHz, 12GB RAM, compare.exe (release, x64):
 ```
@@ -55,7 +55,7 @@ glbinding/glew decrease (error checks): -1.26582%
 finalizing ...
 ```
 
-#### Windows 8.1, AMD Radeon™ HD 8570M
+##### Windows 8.1, AMD Radeon™ HD 8570M
 
 Intel(R) Core(TM) i5-3337U CPU @ 1.8GHz, 6GB RAM, compare.exe (release, x64):
 ```
@@ -86,7 +86,7 @@ glbinding/glew decrease (error checks): 0.875547%
 finalizing ...
 ```
 
-#### Windows 8.1, Intel HD Graphics 4000
+##### Windows 8.1, Intel HD Graphics 4000
 
 Intel(R) Core(TM) i5-3337U CPU @ 1.8GHz, 6GB RAM, compare.exe (release, x64):
 ```
