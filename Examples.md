@@ -15,8 +15,9 @@ It compares the execution times of identical rendering code, dispatched once wit
 
 Various outputs of compare on different systems: 
 
-#### Windows 8.1, Intel(R) Xeon(R) CPU W3530 @ 2.8GHz, compare.exe (release, x64):
+#### Windows 8.1, GTX 680
 
+Intel(R) Xeon(R) CPU W3530 @ 2.8GHz, 12GB RAM, compare.exe (release, x64):
 ```
 test: initialize bindings ...
       glbinding : 5001.3 us
