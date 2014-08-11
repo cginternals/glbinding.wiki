@@ -8,7 +8,7 @@
 | ------------ | ------------ |
 |  16² cubes (default) | 8² cubes |
 | [[examples/cubescape-16.png|alt=cubescape-16]] | [[examples/cubescape-8.png|alt=cubescape-8]] |
-|  64² cubes (default) | 2048² cubes |
+|  64² cubes | 2048² cubes |
 | [[examples/cubescape-64.png|alt=cubescape-64]] | [[examples/cubescape-2048.png|alt=cubescape-2048]] |
 
 ## qt-cubescape
@@ -158,6 +158,7 @@ glDeleteVertexArrays(1, 0000000140013B0C)
 ## functions
 
 
+
 ```
 [-.- EXTENSIONS]
 
@@ -195,67 +196,6 @@ GL_ARB_compute_shader (supported)
 
 GL_ARB_copy_image (supported)
 	(0x000000005FB8D850) glCopyImageSubData
-
-GL_ARB_debug_output (supported)
-	(0x000000005FB8EBD0) glDebugMessageControlARB
-	(0x000000005FB8E9D0) glDebugMessageCallbackARB
-	(0x000000005FB8EDD0) glDebugMessageInsertARB
-	(0x000000005FB98190) glGetDebugMessageLogARB
-
-GL_ARB_explicit_uniform_location (supported)
-
-GL_ARB_framebuffer_no_attachments (supported)
-	(0x000000005FB98C90) glGetFramebufferParameteriv
-	(0x000000005FB94B10) glFramebufferParameteri
-
-GL_ARB_internalformat_query2 (supported)
-	(0x000000005FB99590) glGetInternalformati64v
-
-GL_ARB_invalidate_subdata (supported)
-	(0x000000005FBA1F90) glInvalidateFramebuffer
-	(0x000000005FBA2010) glInvalidateSubFramebuffer
-	(0x000000005FBA2090) glInvalidateTexImage
-	(0x000000005FBA1F10) glInvalidateBufferSubData
-	...
-
-GL_ARB_multi_draw_indirect (supported)
-	(0x000000005FBA6F10) glMultiDrawElementsIndirect
-	(0x000000005FBA6B90) glMultiDrawArraysIndirect
-
-GL_ARB_program_interface_query (supported)
-	(0x000000005FB9C010) glGetProgramInterfaceiv
-	(0x000000005FB9C810) glGetProgramResourceName
-	(0x000000005FB9C710) glGetProgramResourceLocation
-	(0x000000005FB9C790) glGetProgramResourceLocationIndex
-	...
-
-GL_ARB_shader_image_size (supported)
-
-GL_ARB_shader_storage_buffer_object (supported)
-	(0x000000005FBB9E50) glShaderStorageBlockBinding
-
-GL_ARB_stencil_texturing (supported)
-
-GL_ARB_texture_buffer_range (supported)
-	(0x000000005FBBA7D0) glTexBufferRange
-
-GL_ARB_texture_storage_multisample (supported)
-	(0x000000005FBC14D0) glTexStorage3DMultisample
-	(0x000000005FBC1350) glTexStorage2DMultisample
-
-GL_ARB_texture_view (supported)
-	(0x000000005FBC24D0) glTextureView
-
-GL_ARB_vertex_attrib_binding (supported)
-	(0x000000005FBCF950) glVertexAttribIFormat
-	(0x000000005FB853D0) glBindVertexBuffer
-	(0x000000005FBD1C50) glVertexBindingDivisor
-	(0x000000005FBCE250) glVertexAttribBinding
-	...
-
-GL_EXT_debug_label
-	(0x000000005FB9AC10) glGetObjectLabelEXT
-	(0x000000005FBA3690) glLabelObjectEXT
 
 ...
 
