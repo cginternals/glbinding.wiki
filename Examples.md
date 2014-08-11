@@ -24,7 +24,7 @@ It compares the execution times of identical rendering code, dispatched once wit
 
 Various outputs of compare on different systems: 
 
-#### Windows 8.1, GTX 680
+#### Windows 8.1, NVIDIA Geforce GTX 680
 
 Intel(R) Xeon(R) CPU W3530 @ 2.8GHz, 12GB RAM, compare.exe (release, x64):
 ```
@@ -49,10 +49,75 @@ test: again, now with error checking ...
       glbinding : 15.6 us
 
 glbinding/glew decrease:                -2.75862%
+
 glbinding/glew decrease (error checks): -1.26582%
 
 finalizing ...
-Press any key to continue . . .
+```
+
+#### Windows 8.1, AMD Radeon™ HD 8570M
+
+Intel(R) Core(TM) i5-3337U CPU @ 1.8GHz, 6GB RAM, compare.exe (release, x64):
+
+```
+test: initialize bindings ...
+      glbinding : 1001.8 us
+      glew      : 7005.2 us
+
+OpenGL Version:  4.4
+OpenGL Vendor:   ATI Technologies Inc.
+OpenGL Renderer: AMD Radeon (TM) HD 8500M/8700M
+
+prep: warm-up ...
+      glew
+      glbinding
+
+test: average call times for 8192 x 24 calls ...
+      glew      : 159.1 us
+      glbinding : 159.6 us
+
+test: again, now with error checking ...
+      glew      : 159.9 us
+      glbinding : 161.3 us
+
+glbinding/glew decrease:                0.314268%
+
+glbinding/glew decrease (error checks): 0.875547%
+
+finalizing ...
+```
+
+#### Windows 8.1, Intel HD Graphics 4000
+
+Intel(R) Core(TM) i5-3337U CPU @ 1.8GHz, 6GB RAM, compare.exe (release, x64):
+
+```
+
+test: initialize bindings ...
+      glbinding : 1003 us
+      glew      : 3002 us
+
+OpenGL Version:  4.0
+OpenGL Vendor:   Intel
+OpenGL Renderer: Intel(R) HD Graphics 4000
+
+prep: warm-up ...
+      glew
+      glbinding
+
+test: average call times for 8192 x 24 calls ...
+      glew      : 55.8 us
+      glbinding : 55.2 us
+
+test: again, now with error checking ...
+      glew      : 57.7 us
+      glbinding : 58.3 us
+
+glbinding/glew decrease:                -1.07527%
+
+glbinding/glew decrease (error checks):  1.03986%
+
+finalizing ...
 ```
 
 ## callbacks
