@@ -119,6 +119,38 @@ glbinding/glew decrease (error checks):  1.03986%
 finalizing ...
 ```
 
+##### Ubuntu 14.4, NVIDIA Quadro 4000
+
+Intel(R) Xeon(R) CPU W3530 @ 2.8GHz, 6GB RAM, compare.exe (release, x64):
+```
+test: initialize bindings ...
+      glbinding : 2360.39 us
+      glew      : 4986.19 us
+
+OpenGL Version:  4.4
+OpenGL Vendor:   NVIDIA Corporation
+OpenGL Renderer: Quadro 4000/PCIe/SSE2
+
+prep: warm-up ...
+      glew      
+      glbinding 
+
+test: average call times for 8192 x 24 calls ...
+      glew      : 8.661 us
+      glbinding : 8.724 us
+
+test: again, now with error checking ...
+      glew      : 8.658 us
+      glbinding : 8.886 us
+
+glbinding/glew decrease:                0.727399%
+
+glbinding/glew decrease (error checks): 2.6334%
+
+finalizing ...
+```
+
+
 ## callbacks
 
 *callbacks* uses ```After``` and ```ParametersAndReturnValue``` callbacks for logging every function call while drawing the *compare* scene. The output is:
@@ -252,5 +284,4 @@ OpenGL Revision: 27590 (gl.xml)
 ## meta
 
 ToDo
-
 
