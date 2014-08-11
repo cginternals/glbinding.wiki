@@ -283,5 +283,35 @@ OpenGL Revision: 27590 (gl.xml)
 
 ## meta
 
-ToDo
+*meta* gathers list of string for versions, enums, and extensions and converts them to their associated OpenGL symbols:
 
+```
+[VERSIONS]
+
+# Versions: 17
+
+1.0
+1.1
+
+...
+
+[ENUMS]
+
+# Enums: 3352
+
+ (0x00040b) GL_AUX2
+ (0x008cda) GL_FRAMEBUFFER_INCOMPLETE_FORMATS_EXT
+ 
+...
+
+[EXTENSIONS]
+
+ # Extensions: 486
+
+ GL_3DFX_multisample 
+ GL_3DFX_tbuffer 
+ 
+...
+
+OpenGL Revision: 27590 (gl.xml)
+```
