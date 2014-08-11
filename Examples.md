@@ -119,7 +119,7 @@ finalizing ...
 
 ## callbacks
 
-*callbacks* uses ```After``` and ```ParametersAndReturnValue``` callbacks for logging every function call while drawing. The output is:
+*callbacks* uses ```After``` and ```ParametersAndReturnValue``` callbacks for logging every function call while drawing the *compare* scene. The output is:
 ```
 OpenGL Version:  4.0
 OpenGL Vendor:   Intel
