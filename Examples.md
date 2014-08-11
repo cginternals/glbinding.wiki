@@ -13,7 +13,9 @@
 
 ## qt-cubescape
 
-ToDo
+*qt-cubescape* creates a ```QMainWindow``` that embeds a ```QWindow``` with an ```QOpenGLContext``` and shows a cubescape, using *glbinding* and the exact rendering code of the *cubescape* example.
+
+[[examples/qt-cubescape.png|alt=qt-cubescape]]
 
 ## compare
 
