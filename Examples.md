@@ -189,7 +189,7 @@ glDeleteVertexArrays(1, 0000000140013B0C)
 
 ## functions
 
-
+This example lists all extensions along with their associated functions. For every function and extension the support status is shown, and the supported version are summarized (similar to the [OpenGL Extensions Viewer](http://www.realtech-vr.com/glview/)). Shortened example output:
 
 ```
 [-.- EXTENSIONS]
@@ -264,15 +264,15 @@ WGL_EXT_swap_control
                  2032 assigned to extensions.
 
 # Extensions:    294 of 501 supported (15 of which are unknown to glbinding)
-  # -.- assoc.:  175 / 378
-  # 3.0 assoc.:  21 / 23
-  # 3.1 assoc.:  6 / 7
+  # -.- assoc.:  174 / 381
+  # 3.0 assoc.:  22 / 22
+  # 3.1 assoc.:  6 / 6
   # 3.2 assoc.:  10 / 10
   # 3.3 assoc.:  9 / 9
   # 4.0 assoc.:  13 / 13
   # 4.1 assoc.:  6 / 6
   # 4.2 assoc.:  12 / 12
-  # 4.3 assoc.:  19 / 20
+  # 4.3 assoc.:  19 / 19
   # 4.4 assoc.:  8 / 8
 
 OpenGL Version:  4.4
