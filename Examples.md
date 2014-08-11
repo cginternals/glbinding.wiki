@@ -58,7 +58,6 @@ finalizing ...
 #### Windows 8.1, AMD Radeon™ HD 8570M
 
 Intel(R) Core(TM) i5-3337U CPU @ 1.8GHz, 6GB RAM, compare.exe (release, x64):
-
 ```
 test: initialize bindings ...
       glbinding : 1001.8 us
@@ -90,9 +89,7 @@ finalizing ...
 #### Windows 8.1, Intel HD Graphics 4000
 
 Intel(R) Core(TM) i5-3337U CPU @ 1.8GHz, 6GB RAM, compare.exe (release, x64):
-
 ```
-
 test: initialize bindings ...
       glbinding : 1003 us
       glew      : 3002 us
@@ -123,6 +120,38 @@ finalizing ...
 ## callbacks
 
 *callbacks* uses ```After``` and ```ParametersAndReturnValue``` callbacks for logging every function call while drawing. The output is:
+```
+OpenGL Version:  4.0
+OpenGL Vendor:   Intel
+OpenGL Renderer: Intel(R) HD Graphics 4000
+OpenGL Revision: 27590 (gl.xml)
+
+glViewport(0, 0, 320, 240)
+glClear(GL_DEPTH_BUFFER_BIT | GL_COLOR_BUFFER_BIT)
+glGenVertexArrays(1, 0000000140013B0C)
+glGenBuffers(1, 0000000140013B08)
+glCreateProgram() -> 1
+glCreateShader(GL_VERTEX_SHADER) -> 2
+glShaderSource(2, 1, 0000000140013020, 0000000000000000)
+glCompileShader(2)
+glCreateShader(GL_FRAGMENT_SHADER) -> 3
+glShaderSource(3, 1, 0000000140013028, 0000000000000000)
+glCompileShader(3)
+glAttachShader(1, 2)
+glAttachShader(1, 3)
+glLinkProgram(1)
+glBindBuffer(GL_ARRAY_BUFFER, 1)
+glBufferData(GL_ARRAY_BUFFER, 32, 000000014000D478, GL_STATIC_DRAW)
+glBindVertexArray(1)
+glGetAttribLocation(1, "a_vertex") -> 0
+glEnableVertexAttribArray(0)
+glVertexAttribPointer(0, 2, GL_FLOAT, GL_FALSE, 0, 0000000000000000)
+glUseProgram(1)
+glDrawArrays(GL_TRIANGLE_STRIP, 0, 4)
+glDeleteProgram(1)
+glDeleteBuffers(1, 0000000140013B08)
+glDeleteVertexArrays(1, 0000000140013B0C)
+```
 
 ## functions
 
@@ -131,6 +160,5 @@ ToDo
 ## meta
 
 ToDo
-
 
 
