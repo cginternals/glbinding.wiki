@@ -20,7 +20,7 @@
 ## compare
 
 The comparison example shows that there is no significant overhead involved in using *glbinding* over GLEW.
-It compares the execution times of identical rendering code, dispatched once with *glbinding* and once with GLEW. The rendering would yield the following image, but viewport height is not set and swap buffers not called:
+It compares the function execution times of identical rendering code, dispatched once with *glbinding* and once with GLEW. The rendering would yield the following image, but viewport height is not set and swap buffers not called:
 
 [[examples/compare-behind-the-scenes.png|alt=compare-behind-the-scenes]]
 
