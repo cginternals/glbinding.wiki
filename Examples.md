@@ -122,7 +122,7 @@ finalizing ...
 
 ## callbacks
 
-ToDo
+*callbacks* uses ```After``` and ```ParametersAndReturnValue``` callbacks for logging every function call while drawing. The output is:
 
 ## functions
 
@@ -131,3 +131,6 @@ ToDo
 ## meta
 
 ToDo
+
+
+
