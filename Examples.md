@@ -248,11 +248,11 @@ WGL_EXT_swap_control
 
 [SUMMARY]
 
-# Functions:     2003 of 2651 resolved (648 unresolved)
-                 2032 assigned to extensions.
+# Functions:     2128 of 2773 resolved (645 unresolved)
+                 2139 assigned to extensions.
 
-# Extensions:    294 of 501 supported (15 of which are unknown to glbinding)
-  # -.- assoc.:  174 / 381
+# Extensions:    312 of 520 supported (17 of which are unknown to glbinding)
+  # -.- assoc.:  177 / 384
   # 3.0 assoc.:  22 / 22
   # 3.1 assoc.:  6 / 6
   # 3.2 assoc.:  10 / 10
@@ -260,13 +260,15 @@ WGL_EXT_swap_control
   # 4.0 assoc.:  13 / 13
   # 4.1 assoc.:  6 / 6
   # 4.2 assoc.:  12 / 12
-  # 4.3 assoc.:  19 / 19
+  # 4.3 assoc.:  22 / 22
   # 4.4 assoc.:  8 / 8
+  # 4.5 assoc.:  10 / 11
 
-OpenGL Version:  4.4
+OpenGL Version:  4.5
 OpenGL Vendor:   NVIDIA Corporation
 OpenGL Renderer: GeForce GTX 680/PCIe/SSE2
-OpenGL Revision: 27590 (gl.xml)
+OpenGL Revision: 27693 (gl.xml)
+
 ```
 
 ## meta
