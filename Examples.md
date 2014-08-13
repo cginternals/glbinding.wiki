@@ -221,6 +221,7 @@ GL_ARB_clear_buffer_object (supported)
 
 [EXTENSIONS NOT COVERED BY GLBINDING]
 
+GL_ARB_context_flush_control
 GL_EXTX_framebuffer_mixed_formats
 GL_EXT_Cg_shader
 GL_EXT_import_sync_object
@@ -232,6 +233,7 @@ GL_EXT_transform_feedback2
 GL_KTX_buffer_region
 GL_NVX_nvenc_interop
 GL_NV_ES1_1_compatibility
+GL_NV_ES3_1_compatibility
 GL_NV_gpu_program4_1
 GL_NV_gpu_program_fp64
 GL_WIN_swap_hint
