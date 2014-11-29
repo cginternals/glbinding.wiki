@@ -305,3 +305,52 @@ OpenGL Revision: 27693 (gl.xml)
 
 OpenGL Revision: 27590 (gl.xml)
 ```
+
+# contexts
+
+*contexts* requests OpenGL contexts for all valid versions and lists the resulting versions. This helps to gather intel on context creation on various system setup's (operating systems, GPUs, and OpenGL drivers). 
+
+```
+test: requesting all context configurations ...
+
+  scheme: <requested_version>  <forward> <core>  <created_version>
+
+  1.0  - -  4.4
+  1.0  - c  -.-
+  1.0  f -  -.-
+  1.0  f c  -.-
+
+  ...
+
+  3.0  - -  4.4
+  3.0  - c  -.-
+  3.0  f -  3.0
+  3.0  f c  -.-
+
+  3.1  - -  3.1
+  3.1  - c  -.-
+  3.1  f -  3.1
+  3.1  f c  -.-
+
+  3.2  - -  3.2
+  3.2  - c  3.2
+  3.2  f -  3.2
+  3.2  f c  3.2
+
+  ...
+
+  4.4  - -  4.4
+  4.4  - c  4.4
+  4.4  f -  4.4
+  4.4  f c  4.4
+
+  4.5  - -  -.-
+  4.5  - c  -.-
+  4.5  f -  -.-
+  4.5  f c  -.-
+
+OpenGL Version:  4.4
+OpenGL Vendor:   NVIDIA Corporation
+OpenGL Renderer: GeForce GTX 770/PCIe/SSE2
+OpenGL Revision: 29026 (gl.xml)
+```
