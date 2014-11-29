@@ -1,6 +1,4 @@
-# Examples
-
-## cubescape
+# cubescape
 
 *cubescape* uses a heightmap and cubes/cuboids in combination with instanced drawing to render a tiny landscape. For the input textures, raw texture files are used (created with [glraw](https://github.com/hpicgs/glraw)). The number of cubes per side can be decreased and increased at runtime, thus providing an OpenGL rendering test, that can be arbitrarily scaled for, e.g., performance stress tests.
 
@@ -11,13 +9,13 @@
 |  64² cubes | 2048² cubes |
 | [[examples/cubescape-64.png|alt=cubescape-64]] | [[examples/cubescape-2048.png|alt=cubescape-2048]] |
 
-## qt-cubescape
+# qt-cubescape
 
 *qt-cubescape* creates a ```QMainWindow``` that embeds a ```QWindow``` with an ```QOpenGLContext``` and shows a cubescape, using *glbinding* and the exact rendering code of the *cubescape* example. Furthermore, it allows for toggling full screen and swap interval modes.
 
 [[examples/qt-cubescape.png|alt=qt-cubescape]]
 
-## compare
+# compare
 
 The comparison example shows that there is no significant overhead involved in using *glbinding* over GLEW.
 It compares the function execution times of identical rendering code, dispatched once with *glbinding* and once with GLEW. The rendering would yield the following image, but viewport height is not set and swap buffers not called:
@@ -151,7 +149,7 @@ finalizing ...
 ```
 
 
-## callbacks
+# callbacks
 
 *callbacks* uses ```After``` and ```ParametersAndReturnValue``` callbacks for logging every function call while drawing the *compare* scene. The output is:
 ```
@@ -187,7 +185,7 @@ glDeleteBuffers(1, 0000000140013B08)
 glDeleteVertexArrays(1, 0000000140013B0C)
 ```
 
-## functions
+# functions
 
 This example lists all extensions along with their associated functions. For every function and extension the support status is shown, and the supported version are summarized (similar to the [OpenGL Extensions Viewer](http://www.realtech-vr.com/glview/)). Shortened example output:
 
@@ -273,7 +271,7 @@ OpenGL Revision: 27693 (gl.xml)
 
 ```
 
-## meta
+# meta
 
 *meta* gathers list of string for versions, enums, and extensions and converts them to their associated OpenGL symbols:
 
