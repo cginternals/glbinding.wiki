@@ -1,19 +1,38 @@
-# cubescape
+# callbacks
 
-*cubescape* uses a heightmap and cubes/cuboids in combination with instanced drawing to render a tiny landscape. For the input textures, raw texture files are used (created with [glraw](https://github.com/hpicgs/glraw)). The number of cubes per side can be decreased and increased at runtime, thus providing an OpenGL rendering test, that can be arbitrarily scaled for, e.g., performance stress tests.
+*callbacks* uses ```After``` and ```ParametersAndReturnValue``` callbacks for logging every function call while drawing the *compare* scene. The output is:
+```
+OpenGL Version:  4.0
+OpenGL Vendor:   Intel
+OpenGL Renderer: Intel(R) HD Graphics 4000
+OpenGL Revision: 27590 (gl.xml)
 
-|  |  |
-| ------------ | ------------ |
-|  16² cubes (default) | 8² cubes |
-| [[examples/cubescape-16.png|alt=cubescape-16]] | [[examples/cubescape-8.png|alt=cubescape-8]] |
-|  64² cubes | 2048² cubes |
-| [[examples/cubescape-64.png|alt=cubescape-64]] | [[examples/cubescape-2048.png|alt=cubescape-2048]] |
-
-# qt-cubescape
-
-*qt-cubescape* creates a ```QMainWindow``` that embeds a ```QWindow``` with an ```QOpenGLContext``` and shows a cubescape, using *glbinding* and the exact rendering code of the *cubescape* example. Furthermore, it allows for toggling full screen and swap interval modes.
-
-[[examples/qt-cubescape.png|alt=qt-cubescape]]
+glViewport(0, 0, 320, 240)
+glClear(GL_DEPTH_BUFFER_BIT | GL_COLOR_BUFFER_BIT)
+glGenVertexArrays(1, 0000000140013B0C)
+glGenBuffers(1, 0000000140013B08)
+glCreateProgram() -> 1
+glCreateShader(GL_VERTEX_SHADER) -> 2
+glShaderSource(2, 1, 0000000140013020, 0000000000000000)
+glCompileShader(2)
+glCreateShader(GL_FRAGMENT_SHADER) -> 3
+glShaderSource(3, 1, 0000000140013028, 0000000000000000)
+glCompileShader(3)
+glAttachShader(1, 2)
+glAttachShader(1, 3)
+glLinkProgram(1)
+glBindBuffer(GL_ARRAY_BUFFER, 1)
+glBufferData(GL_ARRAY_BUFFER, 32, 000000014000D478, GL_STATIC_DRAW)
+glBindVertexArray(1)
+glGetAttribLocation(1, "a_vertex") -> 0
+glEnableVertexAttribArray(0)
+glVertexAttribPointer(0, 2, GL_FLOAT, GL_FALSE, 0, 0000000000000000)
+glUseProgram(1)
+glDrawArrays(GL_TRIANGLE_STRIP, 0, 4)
+glDeleteProgram(1)
+glDeleteBuffers(1, 0000000140013B08)
+glDeleteVertexArrays(1, 0000000140013B0C)
+```
 
 # compare
 
@@ -148,44 +167,6 @@ glbinding/glew decrease (error checks): 2.6334%
 finalizing ...
 ```
 
-
-# callbacks
-
-*callbacks* uses ```After``` and ```ParametersAndReturnValue``` callbacks for logging every function call while drawing the *compare* scene. The output is:
-```
-OpenGL Version:  4.0
-OpenGL Vendor:   Intel
-OpenGL Renderer: Intel(R) HD Graphics 4000
-OpenGL Revision: 27590 (gl.xml)
-
-glViewport(0, 0, 320, 240)
-glClear(GL_DEPTH_BUFFER_BIT | GL_COLOR_BUFFER_BIT)
-glGenVertexArrays(1, 0000000140013B0C)
-glGenBuffers(1, 0000000140013B08)
-glCreateProgram() -> 1
-glCreateShader(GL_VERTEX_SHADER) -> 2
-glShaderSource(2, 1, 0000000140013020, 0000000000000000)
-glCompileShader(2)
-glCreateShader(GL_FRAGMENT_SHADER) -> 3
-glShaderSource(3, 1, 0000000140013028, 0000000000000000)
-glCompileShader(3)
-glAttachShader(1, 2)
-glAttachShader(1, 3)
-glLinkProgram(1)
-glBindBuffer(GL_ARRAY_BUFFER, 1)
-glBufferData(GL_ARRAY_BUFFER, 32, 000000014000D478, GL_STATIC_DRAW)
-glBindVertexArray(1)
-glGetAttribLocation(1, "a_vertex") -> 0
-glEnableVertexAttribArray(0)
-glVertexAttribPointer(0, 2, GL_FLOAT, GL_FALSE, 0, 0000000000000000)
-glUseProgram(1)
-glDrawArrays(GL_TRIANGLE_STRIP, 0, 4)
-glDeleteProgram(1)
-glDeleteBuffers(1, 0000000140013B08)
-glDeleteVertexArrays(1, 0000000140013B0C)
-```
-
-
 # contexts
 
 *contexts* requests OpenGL contexts for all valid versions and lists the resulting versions. This helps to gather intel on context creation on various system setup's (operating systems, GPUs, and OpenGL drivers). 
@@ -234,6 +215,23 @@ OpenGL Vendor:   NVIDIA Corporation
 OpenGL Renderer: GeForce GTX 770/PCIe/SSE2
 OpenGL Revision: 29026 (gl.xml)
 ```
+
+# cubescape
+
+*cubescape* uses a heightmap and cubes/cuboids in combination with instanced drawing to render a tiny landscape. For the input textures, raw texture files are used (created with [glraw](https://github.com/hpicgs/glraw)). The number of cubes per side can be decreased and increased at runtime, thus providing an OpenGL rendering test, that can be arbitrarily scaled for, e.g., performance stress tests.
+
+|  |  |
+| ------------ | ------------ |
+|  16² cubes (default) | 8² cubes |
+| [[examples/cubescape-16.png|alt=cubescape-16]] | [[examples/cubescape-8.png|alt=cubescape-8]] |
+|  64² cubes | 2048² cubes |
+| [[examples/cubescape-64.png|alt=cubescape-64]] | [[examples/cubescape-2048.png|alt=cubescape-2048]] |
+
+# cubescape-qt
+
+*cubescape-qt* creates a ```QMainWindow``` that embeds a ```QWindow``` with an ```QOpenGLContext``` and shows a cubescape, using *glbinding* and the exact rendering code of the *cubescape* example. Furthermore, it allows for toggling full screen and swap interval modes.
+
+[[examples/qt-cubescape.png|alt=qt-cubescape]]
 
 # functions
 
@@ -355,3 +353,7 @@ OpenGL Revision: 27693 (gl.xml)
 
 OpenGL Revision: 27590 (gl.xml)
 ```
+
+# queries
+
+*queries* ...
