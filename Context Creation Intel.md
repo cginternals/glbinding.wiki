@@ -1,1 +1,5 @@
 # Gathering Intel on Context Creation on Various System Configurations
+
+| Operating System | OpenGL Vendor | OpenGL Renderer | GPU Driver | R | C | f | c | fc |
+| ---------------- | ------------- | --------------- | ---------- | ------- | --- | --- | --- | --- |
+| Windows 8.1 | NVIDIA Corporation | GeForce GTX 770 | NVIDIA 344.65 |1.0<br>1.1<br>1.2<br>1.3<br>1.4<br>1.5<br>2.0<br>2.1<br>3.0<br>3.1<br>3.2<br>3.3<br>4.0<br>4.1<br>4.2<br>4.3<br>4.4<br>4.5|4.4<br>4.4<br>4.4<br>4.4<br>4.4<br>4.4<br>4.4<br>4.4<br>4.4<br>3.1<br>3.2<br>3.3<br>4.0<br>4.1<br>4.2<br>4.3<br>4.4<br>-.-|-.-<br>-.-<br>-.-<br>-.-<br>-.-<br>-.-<br>-.-<br>-.-<br>-.-<br>-.-<br>3.2<br>3.3<br>4.0<br>4.1<br>4.2<br>4.3<br>4.4<br>-.-|-.-<br>-.-<br>-.-<br>-.-<br>-.-<br>-.-<br>-.-<br>-.-<br>3.0<br>3.1<br>3.2<br>3.3<br>4.0<br>4.1<br>4.2<br>4.3<br>4.4<br>-.-|-.-<br>-.-<br>-.-<br>-.-<br>-.-<br>-.-<br>-.-<br>-.-<br>-.-<br>-.-<br>3.2<br>3.3<br>4.0<br>4.1<br>4.2<br>4.3<br>4.4<br>-.-|
