@@ -1,6 +1,6 @@
 # Gathering Intel on Context Creation on Various System Configurations
 
-The data can be created by running contexts example with ```--markdown```.
+The data can be created by running ```contexts``` example with ```--markdown```.
 
 | Operating System | OpenGL Vendor | OpenGL Renderer | GPU Driver | R |  | c | f | cf |
 | ---------------- | ------------- | --------------- | ---------- | ------- | --- | --- | --- | --- |
