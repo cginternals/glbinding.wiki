@@ -1,3 +1,5 @@
+Note: this requires ```OPTION_BUILD_EXAMPLES=On```.
+
 ## callbacks
 
 *callbacks* uses ```After``` and ```ParametersAndReturnValue``` callbacks for logging every function call while drawing the *compare* scene. The output is:
