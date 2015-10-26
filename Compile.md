@@ -1,11 +1,11 @@
 ## Download Source
 
-For a from-source build of glbinding, you first have to get the source code. The source code is hosted on GitHub. Download it and switch to the created glbinding directory
+For a from-source build of glbinding, you first have to get the source code. The source code is hosted on GitHub. Download it and switch to the created glbinding directory.
 ```
 git clone https://github.com/cginternals/glbinding.git
 cd glbinding
 ```
-Depending on your version of glbinding you want to build, choose the appropriate tag or branch
+Depending on your version of glbinding you want to build, choose the appropriate tag or branch.
 ```
 git fetch --tags
 git checkout v1.1.0
