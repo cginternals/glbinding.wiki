@@ -1,6 +1,4 @@
-## Install glbinding
-
-glbinding is available at different platforms using different distribution channels.
+glbinding is available at different platforms using different distribution channels. Mainly, you can download the source and manually [[compile|Compile]] it, or your use pre-compiled downloads provided at GitHub. For systems providing package managers, we strive for precompiled packages.
 
 ### Windows
 
