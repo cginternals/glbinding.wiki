@@ -1,6 +1,11 @@
 Although glbinding is pretty low-level and doesn't require much dependencies, it provides itself just a library. For the examples, demos and tools, other third party libraries have to be installed.
 
 The current dependencies of glbinding are
+* [CMake](https://cmake.org/) the build system of glbinding
+ * 2.8.11 or newer
+* [Doxygen](http://www.stack.nl/~dimitri/doxygen/) to generate the documentation on your system
+ * 1.8 or newer
+ * Optional [graphviz](http://www.graphviz.org/) package for the diagrams
 * [GLFW](http://www.glfw.org/) for examples and tools
  * 3.0 or newer
 * [GLEW](http://glew.sourceforge.net/) for the comparison example
