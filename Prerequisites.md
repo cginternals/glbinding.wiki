@@ -2,6 +2,10 @@ Although glbinding is pretty low-level and doesn't require much dependencies, it
 
 The current dependencies of glbinding are
 * [GLFW](http://www.glfw.org/) for examples and tools
+ * 3.0 or newer
 * [GLEW](http://glew.sourceforge.net/) for the comparison example
+ * 1.10 or newer
 * [Qt5](http://www.qt.io/developers/) for the qt-based example
+ * 5.1 or newer
 * [Python](https://www.python.org/) to update the ```gl.xml``` or re-generate the API
+ * 2.7 or 3.0 or newer
