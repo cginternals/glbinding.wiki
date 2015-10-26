@@ -1,6 +1,7 @@
 Although glbinding is pretty low-level and doesn't require much dependencies, it provides itself just a library. For the examples, demos and tools, other third party libraries have to be installed.
 
 The current dependencies of glbinding are
+* [git](https://git-scm.com/) for version control and script supporting tasks (see Python dependency)
 * [CMake](https://cmake.org/) the build system of glbinding
  * 2.8.11 or newer
 * [Doxygen](http://www.stack.nl/~dimitri/doxygen/) to generate the documentation on your system
