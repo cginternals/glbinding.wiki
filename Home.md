@@ -4,9 +4,7 @@ This wiki is separated into the following categories:
  * [[Install glbinding|Install]]
  * [[Compile glbinding|Compile]]
    * [[Prerequisites/Dependencies|Prerequisites]]
-* Use glbinding in your own project
  * [[Link glbinding|Link]]
- * [[Use glbinding headers|Headers]]
 * glbinding API usage
  * [[Initialization|Initialization]]
  * [[Per-feature headers|Header Structure]]
