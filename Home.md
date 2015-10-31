@@ -9,7 +9,7 @@ This wiki is separated into the following categories:
 * glbinding API usage
  * [[Initialization|Initialization]]
  * [[Per-feature headers|Header Structure]]
- * [[Type safety|Tape Safety]]
+ * [[Type safety|Type Safety]]
  * [[Callbacks|Callbacks]]
  * [[Multi-threading|Multi-Threading]]
  * [[Meta-information|Meta-Information]]
