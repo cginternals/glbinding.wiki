@@ -16,13 +16,13 @@ glbinding is available at different platforms using different distribution chann
 * Download the source code and commence [[building from source|Compile]]
  * ```git clone https://github.com/cginternals/glbinding.git```
 
-#### Debian-based systems
+[//]: # (#### Debian-based systems)
 
-* Install the [[PPA|glbinding PPA]] for your system and install the package ```glbinding``` using the package manager of your choice
+[//]: # (* Install the [[PPA|glbinding PPA]] for your system and install the package ```glbinding``` using the package manager of your choice)
 
-#### RPM-based systems
+[//]: # (#### RPM-based systems)
 
-* Install the [[RPM Repository|glbinding RPM Repository]] for your system and install the package ```glbinding``` using the package manager of your choice
+[//]: # (* Install the [[RPM Repository|glbinding RPM Repository]] for your system and install the package ```glbinding``` using the package manager of your choice)
 
 #### Arch Linux
 
