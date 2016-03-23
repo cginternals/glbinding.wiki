@@ -1,3 +1,5 @@
+**THIS PAGE IS DEPRECATED AND WILL BE REMOVED SOON**
+
 ## Download Source
 
 For a from-source build of glbinding, you first have to get the source code. The source code is hosted on GitHub. Download it and switch to the created glbinding directory.
