@@ -1,22 +1,15 @@
-This wiki is separated into the following categories:
+###### Professional Support and Services
+ * Training, Integration, Customization, and more by [CG Internals](https://www.cginternals.com)
 
-* Setup glbinding
- * [[Install glbinding|Install]], or
- * Build from source
-    * [[Used prerequisites/dependencies|Prerequisites]]
-    * [[Compile glbinding|Compile]]
-    * [[Link glbinding|Link]]
-* glbinding API usage
- * [[Initialization|Initialization]]
- * [[Per-feature headers|Header Structure]]
- * [[Type safety|Type Safety]]
- * [[Callbacks|Callbacks]]
- * [[Multi-threading|Multi-Threading]]
- * [[Meta-information|Meta-Information]]
-* Testing glbinding
+###### Testing glbinding
  * [[Examples|Examples]]
-* Leveraging glbinding
+
+###### Leveraging glbinding
  * [[Tools|Tools]]
-* User-based OpenGL database
- * [[Context creation cheat sheet | Context Creation Cheat Sheet]]
+
+###### User-based OpenGL Knowledge
+ * [[Context Creation Cheat Sheet | Context Creation Cheat Sheet]]
  * [[gl.xml errors|API Errors]]
+
+###### External Documentation
+ * [Doxygen Documentation](cginternals.github.io/glbinding/documentation)
