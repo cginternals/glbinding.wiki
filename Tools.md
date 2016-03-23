@@ -135,7 +135,7 @@ OpenGL Revision: 27693 (gl.xml)
 
 ## meta
 
-*meta* gathers list of string for versions, enums, and extensions and converts them to their associated OpenGL symbols (note: this example is more effective with ```OPTION_GL_BY_STRINGS=On```):
+*meta* gathers list of string for versions, enums, and extensions and converts them to their associated OpenGL symbols:
 
 ```
 [VERSIONS]
