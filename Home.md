@@ -15,5 +15,5 @@ Please contact [CG Internals](https://www.cginternals.com) for professional supp
  * [[gl.xml errors|API Errors]]
 
 ###### Additional Documentation
- * Extensive Documentation ([README.md](https://github.com/cginternals/glbinding/blob/master/README.md)) with instructions, code snippets, and more.
+ * [Extensive Documentation (README.md)](https://github.com/cginternals/glbinding/blob/master/README.md) with instructions, code snippets, and more.
  * Generated [Doxygen Documentation](cginternals.github.io/glbinding/documentation).
