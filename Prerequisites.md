@@ -1,3 +1,5 @@
+**THIS PAGE IS DEPRECATED AND WILL BE REMOVED SOON**
+
 Although glbinding is pretty low-level and doesn't require much dependencies, it provides itself just a library. For the examples, demos and tools, other third party libraries have to be installed.
 
 The current dependencies of glbinding are
