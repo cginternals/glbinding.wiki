@@ -1,5 +1,3 @@
-Note: this requires ```OPTION_BUILD_TOOLS=On```.
-
 ## contexts
 
 *contexts* requests OpenGL contexts for all valid versions and lists the resulting versions. This helps to gather intel on context creation on various system setup's (operating systems, GPUs, and OpenGL drivers). Feel free to post your results to complete the [[Context Creation Cheat Sheet]]. Example output on a Windows 8.1:
