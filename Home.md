@@ -1,15 +1,19 @@
-###### Professional Support and Services
- * Training, Integration, Customization, and more by [CG Internals](https://www.cginternals.com)
+###### Professional Support and Service
 
-###### Testing glbinding
- * [[Examples|Examples]]
+![cginternals](https://raw.githubusercontent.com/cginternals/glbinding/glbinding-2.0-release/cginternals-logo.png)
+
+Please contact [CG Internals](https://www.cginternals.com) for professional support (e.g., Integration, Customization, Training).
+
+###### Try Out glbinding
+ * [[Documentation of all Examples | Examples]].
 
 ###### Leveraging glbinding
- * [[Tools|Tools]]
+ * [[Documentation of all Tools | Tools]]
 
 ###### User-based OpenGL Knowledge
  * [[Context Creation Cheat Sheet | Context Creation Cheat Sheet]]
  * [[gl.xml errors|API Errors]]
 
-###### External Documentation
- * [Doxygen Documentation](cginternals.github.io/glbinding/documentation)
+###### Additional Documentation
+ * Extensive Documentation ([README.md](https://github.com/cginternals/glbinding/blob/master/README.md)) with instructions, code snippets, and more.
+ * Generated [Doxygen Documentation](cginternals.github.io/glbinding/documentation).
