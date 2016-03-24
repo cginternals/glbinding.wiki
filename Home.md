@@ -1,11 +1,11 @@
 ###### Professional Support and Service
 
-[![cginternals](https://raw.githubusercontent.com/cginternals/glbinding/glbinding-2.0-release/cginternals-logo.png)](https://www.cginternals.com)
+[![cginternals](https://raw.githubusercontent.com/cginternals/glbinding/master/cginternals-logo.png)](https://www.cginternals.com)
 
 For professional support (e.g., integration, customization, training) contact [CG Internals](https://www.cginternals.com).
 
 ###### Try Out glbinding
- * [[Documentation of all Examples | Examples]].
+ * [[Documentation of all Examples | Examples]]
 
 ###### Leveraging glbinding
  * [[Documentation of all Tools | Tools]]
