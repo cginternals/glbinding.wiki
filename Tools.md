@@ -1,4 +1,10 @@
-## contexts
+Brief overview of the following glbinding tools:
+* [glcontext](#glcontexts)
+* [glfunctions](#glfunctions)
+* [glmeta](#glmeta)
+* [glqueries](#glqueries)
+
+## glcontexts
 
 *contexts* requests OpenGL contexts for all valid versions and lists the resulting versions. This helps to gather intel on context creation on various system setup's (operating systems, GPUs, and OpenGL drivers). Feel free to post your results to complete the [[Context Creation Cheat Sheet]]. Example output on a Windows 8.1:
 
@@ -47,7 +53,7 @@ OpenGL Renderer: GeForce GTX 770/PCIe/SSE2
 OpenGL Revision: 29026 (gl.xml)
 ```
 
-## functions
+## glfunctions
 
 This example lists all extensions along with their associated functions. For every function and extension the support status is shown, and the supported version are summarized (similar to the [OpenGL Extensions Viewer](http://www.realtech-vr.com/glview/)). Shortened example output:
 
@@ -133,7 +139,7 @@ OpenGL Revision: 27693 (gl.xml)
 
 ```
 
-## meta
+## glmeta
 
 *meta* gathers list of string for versions, enums, and extensions and converts them to their associated OpenGL symbols:
 
@@ -168,7 +174,7 @@ OpenGL Revision: 27693 (gl.xml)
 OpenGL Revision: 27590 (gl.xml)
 ```
 
-## queries
+## glqueries
 
 *queries* calls glGet functions to retrieve lots (probably not all) valid glGet enums and further verifies the specification defaults:
 
