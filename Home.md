@@ -2,7 +2,7 @@
 
 [![cginternals](https://raw.githubusercontent.com/cginternals/glbinding/glbinding-2.0-release/cginternals-logo.png)](https://www.cginternals.com)
 
-Please contact [CG Internals](https://www.cginternals.com) for professional support (e.g., Integration, Customization, Training).
+Please contact [CG Internals](https://www.cginternals.com) for professional support (e.g., integration, customization, training).
 
 ###### Try Out glbinding
  * [[Documentation of all Examples | Examples]].
