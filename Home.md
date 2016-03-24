@@ -1,6 +1,6 @@
 ###### Professional Support and Service
 
-![cginternals](https://raw.githubusercontent.com/cginternals/glbinding/glbinding-2.0-release/cginternals-logo.png)
+[![cginternals](https://raw.githubusercontent.com/cginternals/glbinding/glbinding-2.0-release/cginternals-logo.png)](https://www.cginternals.com)
 
 Please contact [CG Internals](https://www.cginternals.com) for professional support (e.g., Integration, Customization, Training).
 
