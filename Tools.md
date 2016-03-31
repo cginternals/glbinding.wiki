@@ -4,7 +4,12 @@ Brief overview of the following glbinding tools:
 * [glmeta](#glmeta)
 * [glqueries](#glqueries)
 
-The tools are also available pre-compiled for windows [glbinding-2.0.0-msvc2015-x64-tools.zip](https://github.com/cginternals/glbinding/releases/download/v2.0.0/glbinding-2.0.0-msvc2015-x64-tools.zip) or via ```sudo apt-add-repository ppa:cginternals/backports-ppa && sudo apt-get update && sudo apt-get install libglbinding-tools``` (e.g., for Ubuntu 14.04 and above).
+The tools are also available pre-compiled, e.g., as Windows archive [glbinding-2.0.0-msvc2015-x64-tools.zip](https://github.com/cginternals/glbinding/releases/download/v2.0.0/glbinding-2.0.0-msvc2015-x64-tools.zip) or Ubuntu package:
+```
+sudo apt-add-repository ppa:cginternals/ppa
+sudo apt-get update
+sudo apt-get install libglbinding-tools
+```
 
 ## glcontexts
 
