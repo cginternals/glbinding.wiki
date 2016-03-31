@@ -4,6 +4,8 @@ Brief overview of the following glbinding tools:
 * [glmeta](#glmeta)
 * [glqueries](#glqueries)
 
+The tools are also available pre-compiled for windows [glbinding-2.0.0-msvc2015-x64-tools.zip](https://github.com/cginternals/glbinding/releases/download/v2.0.0/glbinding-2.0.0-msvc2015-x64-tools.zip) or via ```sudo apt-add-repository ppa:cginternals/backports-ppa && sudo apt-get update && sudo apt-get install libglbinding-tools``` (e.g., for Ubuntu 14.04 and above).
+
 ## glcontexts
 
 *contexts* requests OpenGL contexts for all valid versions and lists the resulting versions. This helps to gather intel on context creation on various system setup's (operating systems, GPUs, and OpenGL drivers). Feel free to post your results to complete the [[Context Creation Cheat Sheet]]. Example output on a Windows 8.1:
