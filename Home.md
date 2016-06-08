@@ -16,4 +16,4 @@ For professional support (e.g., integration, customization, training) contact [C
 
 ###### Additional Documentation
  * [Extensive Documentation (README.md)](https://github.com/cginternals/glbinding/blob/master/README.md) with instructions, code snippets, and more.
- * Generated [Doxygen Documentation](cginternals.github.io/glbinding/documentation).
+ * Generated [Doxygen Documentation](http://cginternals.github.io/glbinding/documentation).
