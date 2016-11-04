@@ -182,7 +182,7 @@ Please Note: even when there are differences keep in mind that this example meas
 
 ## cubescape
 
-*cubescape* uses a heightmap and cubes/cuboids in combination with instanced drawing to render a tiny landscape. For the input textures, raw texture files are used (created with [glraw](https://github.com/hpicgs/glraw)). The number of cubes per side can be decreased and increased at runtime, thus providing an OpenGL rendering test, that can be arbitrarily scaled for, e.g., performance stress tests.
+*cubescape* uses a height map and cubes/cuboids in combination with instanced drawing to render a tiny landscape. For the input textures, raw texture files are used (created with [glraw](https://github.com/hpicgs/glraw)). The number of cubes per side can be decreased and increased at runtime, thus providing an OpenGL rendering test, that can be arbitrarily scaled for, e.g., performance stress tests.
 
 |  |  |
 | ------------ | ------------ |
@@ -193,6 +193,6 @@ Please Note: even when there are differences keep in mind that this example meas
 
 ## cubescape-qt
 
-*cubescape-qt* creates a ```QMainWindow``` that embeds a ```QWindow``` with an ```QOpenGLContext``` and shows a cubescape, using *glbinding* and the exact rendering code of the *cubescape* example. Furthermore, it allows for toggling full screen and swap interval modes.
+*cubescape-qt* creates a ```QMainWindow``` that embeds a ```QWindow``` with a ```QOpenGLContext``` and shows a cubescape, using *glbinding* and the exact rendering code of the *cubescape* example. Furthermore, it allows for toggling full screen and swap interval modes.
 
 [[examples/qt-cubescape.png|alt=qt-cubescape]]
