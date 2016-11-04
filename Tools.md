@@ -62,7 +62,7 @@ OpenGL Revision: 29026 (gl.xml)
 
 ## glfunctions
 
-This example lists all extensions along with their associated functions. For every function and extension the support status is shown, and the supported version are summarized (similar to the [OpenGL Extensions Viewer](http://www.realtech-vr.com/glview/)). Shortened example output:
+This example lists all extensions along with their associated functions. For every function and extension, the support status is shown, and the supported version are summarized (similar to the [OpenGL Extensions Viewer](http://www.realtech-vr.com/glview/)). Shortened example output:
 
 ```
 [-.- EXTENSIONS]
