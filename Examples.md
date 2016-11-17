@@ -186,7 +186,7 @@ Please Note: even when there are differences keep in mind that this example meas
 |  |  |
 | ------------ | ------------ |
 |  16² cubes (default) | 8² cubes |
-| [[[examples/cubescape-16.jpg|alt=cubescape-16]]](examples/cubescape-16.jpg) | [[examples/cubescape-8.jpg|alt=cubescape-8]] |
+| [[examples/cubescape-16.jpg|alt=cubescape-16]][source image](examples/cubescape-16.jpg) | [[examples/cubescape-8.jpg|alt=cubescape-8]] |
 |  64² cubes | 2048² cubes |
 | [[examples/cubescape-64.jpg|alt=cubescape-64]] | [[examples/cubescape-2048.jpg|alt=cubescape-2048]] |
 
