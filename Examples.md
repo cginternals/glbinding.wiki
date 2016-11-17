@@ -47,7 +47,7 @@ glDeleteVertexArrays(1, 0000000140013B0C)
 The comparison example shows that there is no significant overhead involved in using *glbinding* over GLEW.
 It compares the function execution times of identical rendering code, dispatched once with *glbinding* and once with GLEW. The rendering would yield the following image, but viewport height is not set and swap buffers not called:
 
-[[examples/compare-behind-the-scenes.png|alt=compare-behind-the-scenes]]
+[[examples/compare-behind-the-scenes.jpg|alt=compare-behind-the-scenes]]
 
 Various outputs of compare on different systems: 
 
@@ -187,12 +187,12 @@ Please Note: even when there are differences keep in mind that this example meas
 |  |  |
 | ------------ | ------------ |
 |  16² cubes (default) | 8² cubes |
-| [[examples/cubescape-16.png|alt=cubescape-16]] | [[examples/cubescape-8.png|alt=cubescape-8]] |
+| [[examples/cubescape-16.jpg|alt=cubescape-16]] | [[examples/cubescape-8.jpg|alt=cubescape-8]] |
 |  64² cubes | 2048² cubes |
-| [[examples/cubescape-64.png|alt=cubescape-64]] | [[examples/cubescape-2048.png|alt=cubescape-2048]] |
+| [[examples/cubescape-64.jpg|alt=cubescape-64]] | [[examples/cubescape-2048.jpg|alt=cubescape-2048]] |
 
 ## cubescape-qt
 
 *cubescape-qt* creates a ```QMainWindow``` that embeds a ```QWindow``` with a ```QOpenGLContext``` and shows a cubescape, using *glbinding* and the exact rendering code of the *cubescape* example. Furthermore, it allows for toggling full screen and swap interval modes.
 
-[[examples/qt-cubescape.png|alt=qt-cubescape]]
+[[examples/qt-cubescape.jpg|alt=qt-cubescape]]
