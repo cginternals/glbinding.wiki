@@ -179,7 +179,6 @@ Please Note: even when there are differences keep in mind that this example meas
 
 
 
-
 ## cubescape
 
 *cubescape* uses a height map and cubes/cuboids in combination with instanced drawing to render a tiny landscape. For the input textures, raw texture files are used (created with [glraw](https://github.com/hpicgs/glraw)). The number of cubes per side can be decreased and increased at runtime, thus providing an OpenGL rendering test, that can be arbitrarily scaled for, e.g., performance stress tests.
@@ -187,7 +186,7 @@ Please Note: even when there are differences keep in mind that this example meas
 |  |  |
 | ------------ | ------------ |
 |  16² cubes (default) | 8² cubes |
-| [[examples/cubescape-16.jpg|alt=cubescape-16]] | [[examples/cubescape-8.jpg|alt=cubescape-8]] |
+| [[examples/cubescape-16.jpg|alt=cubescape-16]](examples/cubescape-16.jpg) | [[examples/cubescape-8.jpg|alt=cubescape-8]] |
 |  64² cubes | 2048² cubes |
 | [[examples/cubescape-64.jpg|alt=cubescape-64]] | [[examples/cubescape-2048.jpg|alt=cubescape-2048]] |
 
