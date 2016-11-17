@@ -47,7 +47,8 @@ glDeleteVertexArrays(1, 0000000140013B0C)
 The comparison example shows that there is no significant overhead involved in using *glbinding* over GLEW.
 It compares the function execution times of identical rendering code, dispatched once with *glbinding* and once with GLEW. The rendering would yield the following image, but viewport height is not set and swap buffers not called:
 
-[[examples/compare-behind-the-scenes.jpg|alt=compare-behind-the-scenes]] [source image](examples/compare-behind-the-scenes.png)
+[[examples/compare-behind-the-scenes.jpg|alt=compare-behind-the-scenes]] 
+[source image](examples/compare-behind-the-scenes.png)
 
 Various outputs of compare on different systems: 
 
