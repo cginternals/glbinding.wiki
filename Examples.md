@@ -48,7 +48,6 @@ The comparison example shows that there is no significant overhead involved in u
 It compares the function execution times of identical rendering code, dispatched once with *glbinding* and once with GLEW. The rendering would yield the following image, but viewport height is not set and swap buffers not called:
 
 [[examples/compare-behind-the-scenes.jpg|alt=compare-behind-the-scenes]] 
-
 [source image](examples/compare-behind-the-scenes.png)
 
 Various outputs of compare on different systems: 
