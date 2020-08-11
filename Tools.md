@@ -90,7 +90,7 @@ OpenGL Revision: 20200811 (gl.xml)
 
 ## glfunctions
 
-This example lists all extensions along with their associated functions. For every function and extension, the support status is shown, and the supported version are summarized (similar to the [OpenGL Extensions Viewer](http://www.realtech-vr.com/glview/)). Shortened example output:
+*functions* lists all extensions along with their associated functions. For every function and extension, the support status is shown, and the supported version are summarized (similar to the [OpenGL Extensions Viewer](http://www.realtech-vr.com/glview/)). Shortened example output:
 
 ```
 [-.- EXTENSIONS]
@@ -173,7 +173,9 @@ WGL_EXT_swap_control
   # 1.4 assoc. Functions:
                  glColorSubTable
                  glColorTable
+
   ...
+
                  glGetnTexImage
                  glGetnUniformdv
   # 4.6 assoc. Functions:
@@ -186,6 +188,52 @@ OpenGL Renderer: Intel(R) Iris(R) Plus Graphics
 OpenGL Revision: 20200811 (gl.xml)
 ```
 
+## glinfo
+
+*info* is similar to *glxinfo* and enlists all extensions with respect to their associated OpenGL versions:
+
+```
+Miscellaneous: 8 Extensions
+        GL_EXT_texture_edge_clamp, GL_EXT_texture_rectangle,
+        GL_EXT_texture_storage, GL_INTEL_coarse_fragment_shader,
+        GL_INTEL_multi_rate_fragment_shader, GL_SUN_multi_draw_arrays,
+        GL_WIN_swap_hint, WGL_EXT_swap_control
+
+Unassociated: 116 Extensions
+        GL_3DFX_multisample, GL_3DFX_tbuffer, GL_3DFX_texture_compression_FXT1,
+        GL_AMD_blend_minmax_factor, GL_AMD_conservative_depth, GL_AMD_debug_output,
+        GL_AMD_depth_clamp_separate, GL_AMD_draw_buffers_blend,
+
+...
+
+Feature 4.4 (supported): 8 of 8 Extensions
+        GL_ARB_buffer_storage, GL_ARB_clear_texture, GL_ARB_enhanced_layouts,
+        GL_ARB_multi_bind, GL_ARB_query_buffer_object,
+        GL_ARB_texture_mirror_clamp_to_edge, GL_ARB_texture_stencil8,
+        GL_ARB_vertex_type_10f_11f_11f_rev
+
+Feature 4.5 (supported): 8 of 8 Extensions
+        GL_ARB_ES3_1_compatibility, GL_ARB_clip_control,
+        GL_ARB_conditional_render_inverted, GL_ARB_cull_distance,
+        GL_ARB_direct_state_access, GL_ARB_get_texture_sub_image,
+        GL_ARB_robustness, GL_ARB_texture_barrier
+
+Feature 4.6 (supported): 12 of 12 Extensions
+        GL_ARB_gl_spirv, GL_ARB_indirect_parameters,
+        GL_ARB_pipeline_statistics_query, GL_ARB_polygon_offset_clamp,
+        GL_ARB_shader_atomic_counter_ops, GL_ARB_shader_draw_parameters,
+        GL_ARB_shader_group_vote, GL_ARB_spirv_extensions,
+        GL_ARB_texture_filter_anisotropic,
+        GL_ARB_transform_feedback_overflow_query, GL_KHR_context_flush_control,
+        GL_KHR_no_error
+
+OpenGL Version:  4.6
+OpenGL Vendor:   Intel
+OpenGL Renderer: Intel(R) Iris(R) Plus Graphics
+OpenGL Revision: 20200811 (gl.xml)
+```
+
+
 ## glmeta
 
 *meta* gathers list of string for versions, enums, and extensions and converts them to their associated OpenGL symbols:
@@ -193,7 +241,7 @@ OpenGL Revision: 20200811 (gl.xml)
 ```
 [VERSIONS]
 
-# Versions: 17
+# Versions: 19
 
 1.0
 1.1
