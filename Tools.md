@@ -20,44 +20,72 @@ test: requesting all context configurations ...
 
   scheme: <requested_version>  <forward> <core>  <created_version>
 
-  1.0  - -  4.4
+  1.0  - -  4.6
   1.0  - c  -.-
   1.0  f -  -.-
   1.0  f c  -.-
 
   ...
 
-  3.0  - -  4.4
+  3.0  - -  3.0
   3.0  - c  -.-
-  3.0  f -  3.0
+  3.0  f -  -.-
   3.0  f c  -.-
 
   3.1  - -  3.1
   3.1  - c  -.-
-  3.1  f -  3.1
+  3.1  f -  -.-
   3.1  f c  -.-
 
-  3.2  - -  3.2
-  3.2  - c  3.2
-  3.2  f -  3.2
-  3.2  f c  3.2
+  3.2  - -  3.2c
+  3.2  - c  3.2c
+  3.2  f -  3.2fc
+  3.2  f c  3.2fc
 
-  ...
+  3.3  - -  3.3c
+  3.3  - c  3.3c
+  3.3  f -  3.3fc
+  3.3  f c  3.3fc
 
-  4.4  - -  4.4
-  4.4  - c  4.4
-  4.4  f -  4.4
-  4.4  f c  4.4
+  4.0  - -  4.0c
+  4.0  - c  4.0c
+  4.0  f -  4.0fc
+  4.0  f c  4.0fc
 
-  4.5  - -  -.-
-  4.5  - c  -.-
-  4.5  f -  -.-
-  4.5  f c  -.-
+  4.1  - -  4.1c
+  4.1  - c  4.1c
+  4.1  f -  4.1fc
+  4.1  f c  4.1fc
 
-OpenGL Version:  4.4
-OpenGL Vendor:   NVIDIA Corporation
-OpenGL Renderer: GeForce GTX 770/PCIe/SSE2
-OpenGL Revision: 29026 (gl.xml)
+  4.2  - -  4.2c
+  4.2  - c  4.2c
+  4.2  f -  4.2fc
+  4.2  f c  4.2fc
+
+  4.3  - -  4.3c
+  4.3  - c  4.3c
+  4.3  f -  4.3fc
+  4.3  f c  4.3fc
+
+  4.4  - -  4.4c
+  4.4  - c  4.4c
+  4.4  f -  4.4fc
+  4.4  f c  4.4fc
+
+  4.5  - -  4.5c
+  4.5  - c  4.5c
+  4.5  f -  4.5fc
+  4.5  f c  4.5fc
+
+  4.6  - -  4.6c
+  4.6  - c  4.6c
+  4.6  f -  4.6fc
+  4.6  f c  4.6fc
+
+OpenGL Version:  4.6
+OpenGL Vendor:   Intel
+OpenGL Renderer: Intel(R) Iris(R) Plus Graphics
+OpenGL Revision: 20200811 (gl.xml)
 ```
 
 ## glfunctions
@@ -72,78 +100,90 @@ GL_3DFX_multisample
 GL_3DFX_tbuffer
 	(0x0000000000000000) glTbufferMask3DFX
 
-...
-
-GL_ARB_map_buffer_range (supported)
-	(0x000000005FBA5010) glMapBufferRange
-	(0x000000005FB93E10) glFlushMappedBufferRange
+GL_3DFX_texture_compression_FXT1 (supported)
 
 ...
 
-[4.3 EXTENSIONS]
+[4.6 EXTENSIONS]
 
-GL_ARB_ES3_compatibility (supported)
+GL_ARB_gl_spirv (supported)
+	(0x00007FFF183C2040) glSpecializeShaderARB
 
-GL_ARB_arrays_of_arrays (supported)
+GL_ARB_indirect_parameters (supported)
+	(0x00007FFF183B9B00) glMultiDrawArraysIndirectCountARB
+	(0x00007FFF183B9D20) glMultiDrawElementsIndirectCountARB
 
-GL_ARB_clear_buffer_object (supported)
-	(0x000000005FB869D0) glClearBufferData
-	(0x000000005FB86A50) glClearBufferSubData
+GL_ARB_pipeline_statistics_query (supported)
+
+GL_ARB_polygon_offset_clamp (supported)
+	(0x00007FFF183BD6D0) glPolygonOffsetClamp
+
+GL_ARB_shader_atomic_counter_ops (supported)
 
 ...
 
 [EXTENSIONS NOT COVERED BY GLBINDING]
 
-GL_ARB_context_flush_control
-GL_EXTX_framebuffer_mixed_formats
-GL_EXT_Cg_shader
-GL_EXT_import_sync_object
-GL_EXT_texture_compression_dxt1
 GL_EXT_texture_edge_clamp
-GL_EXT_texture_lod
+GL_EXT_texture_rectangle
 GL_EXT_texture_storage
-GL_EXT_transform_feedback2
-GL_KTX_buffer_region
-GL_NVX_nvenc_interop
-GL_NV_ES1_1_compatibility
-GL_NV_ES3_1_compatibility
-GL_NV_gpu_program4_1
-GL_NV_gpu_program_fp64
+GL_INTEL_coarse_fragment_shader
+GL_INTEL_multi_rate_fragment_shader
+GL_SUN_multi_draw_arrays
 GL_WIN_swap_hint
 WGL_EXT_swap_control
 
 
 [NON-EXTENSION OR NOT-COVERED-EXTENSION FUNCTIONS]
 
-	(0x00007FFF57922BF0) glStencilMask
-	(0x000000005FBCB050) glVertexAttrib1f
-	(0x00007FFF57922C50) glDepthMask
-	(0x000000005FBCF450) glVertexAttribI4sv
+	(0x00007FFF968A0E90) glAccum
+	(0x00007FFF183A84A0) glActiveTexture
+	(0x00007FFF968A1740) glAlphaFunc
+	(0x00007FFF968A2F20) glAreTexturesResident
+	(0x00007FFF968A3510) glArrayElement
+	(0x00007FFF183A8710) glAttachShader
+	(0x00007FFF9689D9F0) glBegin
+	
 	...
+
 
 [SUMMARY]
 
-# Functions:     2128 of 2773 resolved (645 unresolved)
-                 2139 assigned to extensions.
+# Functions:     1793 of 2992 resolved (1199 unresolved)
+                 2358 assigned to extensions.
 
-# Extensions:    312 of 520 supported (17 of which are unknown to glbinding)
-  # -.- assoc.:  177 / 384
-  # 3.0 assoc.:  22 / 22
-  # 3.1 assoc.:  6 / 6
-  # 3.2 assoc.:  10 / 10
+# Extensions:    231 of 619 supported (8 of which are unknown to glbinding)
+  # -.- assoc.:  116 / 503
+  # 1.4 assoc.:  0 / 1
+  # 3.0 assoc.:  9 / 9
+  # 3.1 assoc.:  2 / 2
+  # 3.2 assoc.:  7 / 7
   # 3.3 assoc.:  9 / 9
-  # 4.0 assoc.:  13 / 13
+  # 4.0 assoc.:  12 / 12
   # 4.1 assoc.:  6 / 6
   # 4.2 assoc.:  12 / 12
   # 4.3 assoc.:  22 / 22
   # 4.4 assoc.:  8 / 8
-  # 4.5 assoc.:  10 / 11
+  # 4.5 assoc.:  8 / 8
+  # 4.6 assoc.:  12 / 12
 
-OpenGL Version:  4.5
-OpenGL Vendor:   NVIDIA Corporation
-OpenGL Renderer: GeForce GTX 680/PCIe/SSE2
-OpenGL Revision: 27693 (gl.xml)
+# Missing Feature Extensions and Functions: 
+  # 1.4 assoc. Extensions:
+                 GL_ARB_imaging
+  # 1.4 assoc. Functions:
+                 glColorSubTable
+                 glColorTable
+  ...
+                 glGetnTexImage
+                 glGetnUniformdv
+  # 4.6 assoc. Functions:
+                 glMultiDrawArraysIndirectCount
+                 glMultiDrawElementsIndirectCount
 
+OpenGL Version:  4.6
+OpenGL Vendor:   Intel
+OpenGL Renderer: Intel(R) Iris(R) Plus Graphics
+OpenGL Revision: 20200811 (gl.xml)
 ```
 
 ## glmeta
